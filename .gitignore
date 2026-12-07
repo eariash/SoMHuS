@@ -1,0 +1,9 @@
+# Nunca subir datos horarios crudos ni credenciales
+*.env
+.env*
+horario/
+estado/
+logs/
+__pycache__/
+.venv/
+.DS_Store

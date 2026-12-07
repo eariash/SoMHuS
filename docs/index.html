@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Humedad de suelo · Red Polaris · SENAMHI</title>
+  <meta name="description" content="Visor de humedad y temperatura del suelo de las estaciones SENAMHI de la red Polaris: valores diarios y decadiarios, comparación interanual y entre estaciones.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+  <header class="cabecera">
+    <div class="marca">
+      <img src="img/logo-senamhi.png" alt="SENAMHI" class="logo" onerror="this.remove()">
+      <div>
+        <strong>SENAMHI</strong>
+        <span>Servicio Nacional de Meteorología e Hidrología del Perú</span>
+      </div>
+    </div>
+    <span id="actualizado" class="actualizado"></span>
+  </header>
+  <div class="banda">
+    <div class="banda-int">
+      <h1>Monitoreo de humedad de suelo</h1>
+      <p>Red de estaciones Polaris · valores diarios y decadiarios con control de calidad</p>
+      <nav id="tabs" class="tabs" role="tablist" aria-label="Vistas"></nav>
+    </div>
+  </div>
+  <main id="contenido" class="contenido" aria-live="polite">
+    <p class="nota">Cargando datos…</p>
+  </main>
+  <footer class="pie">
+    <p>Fuente: estaciones SENAMHI en el portal Polaris (SIAP+Micros). Se publican valores agregados (diarios y decadiarios) con control de calidad; los datos horarios no se publican. Información preliminar, sujeta a revisión.</p>
+  </footer>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
