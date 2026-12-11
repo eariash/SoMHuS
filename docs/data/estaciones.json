@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-07T22:35Z",
+ "generado": "2026-12-11T18:12Z",
  "fuente": "Red de estaciones SENAMHI en el portal Polaris (SIAP+Micros)",
  "etiquetas": {
   "hsuelo": [
@@ -64,7 +64,7 @@
    "id": "200",
    "nombre": "INIA - SENAMHI",
    "inicio": "2025-11-11",
-   "fin": "2026-12-07",
+   "fin": "2026-12-10",
    "variables": [
     "tsuelo_5cm",
     "tsuelo_15cm",
@@ -93,7 +93,7 @@
     65,
     75
    ],
-   "completitud_hsuelo": 19.6,
+   "completitud_hsuelo": 20.3,
    "horas_descartadas": 0
   },
   {
@@ -108,13 +108,13 @@
    ],
    "profundidades": [],
    "completitud_hsuelo": null,
-   "horas_descartadas": 12852
+   "horas_descartadas": 12918
   },
   {
    "id": "216",
    "nombre": "EMA - CHAO",
    "inicio": "2025-07-01",
-   "fin": "2026-12-07",
+   "fin": "2026-12-10",
    "variables": [
     "tair_med",
     "hr_med",
@@ -128,7 +128,7 @@
    "id": "217",
    "nombre": "EMA - San Jose",
    "inicio": "2026-02-22",
-   "fin": "2026-12-07",
+   "fin": "2026-12-10",
    "variables": [
     "tair_med",
     "hr_med",
@@ -142,7 +142,7 @@
    "id": "218",
    "nombre": "VIÑA CAYALTÍ",
    "inicio": "2025-04-26",
-   "fin": "2026-12-07",
+   "fin": "2026-12-10",
    "variables": [
     "tair_med",
     "tair_min",
@@ -160,7 +160,7 @@
    "id": "220",
    "nombre": "L2-Lambayeque-EMA-Motupe",
    "inicio": "2025-06-15",
-   "fin": "2026-12-07",
+   "fin": "2026-12-10",
    "variables": [
     "tair_med",
     "tair_min",
@@ -215,7 +215,7 @@
    "id": "221",
    "nombre": "L1-Lambayeque-Jayanca",
    "inicio": "2025-06-14",
-   "fin": "2026-12-07",
+   "fin": "2026-12-10",
    "variables": [
     "tair_med",
     "tair_min",
@@ -270,7 +270,7 @@
    "id": "223",
    "nombre": "L4-Lambayeque-Olmos",
    "inicio": "2025-06-15",
-   "fin": "2026-12-07",
+   "fin": "2026-12-10",
    "variables": [
     "tair_med",
     "tair_min",
@@ -380,7 +380,7 @@
    "id": "225",
    "nombre": "L5-Cajamarca-Chirinos",
    "inicio": "2025-06-15",
-   "fin": "2026-12-07",
+   "fin": "2026-12-10",
    "variables": [
     "tair_med",
     "tair_min",
@@ -435,7 +435,7 @@
    "id": "226",
    "nombre": "L6-Cajamarca-Chirinos",
    "inicio": "2025-06-15",
-   "fin": "2026-12-07",
+   "fin": "2026-12-10",
    "variables": [
     "tair_med",
     "tair_min",
@@ -483,14 +483,14 @@
     105,
     115
    ],
-   "completitud_hsuelo": 49.7,
+   "completitud_hsuelo": 49.4,
    "horas_descartadas": 1653
   },
   {
    "id": "227",
    "nombre": "L7-Cajamarca-Chirinos",
    "inicio": "2025-06-15",
-   "fin": "2026-12-07",
+   "fin": "2026-12-10",
    "variables": [
     "tair_med",
     "tair_min",
@@ -545,7 +545,7 @@
    "id": "228",
    "nombre": "L8-Cajamarca-Chirinos",
    "inicio": "2025-06-15",
-   "fin": "2026-12-07",
+   "fin": "2026-12-10",
    "variables": [
     "tair_med",
     "tair_min",
@@ -600,7 +600,7 @@
    "id": "229",
    "nombre": "S2-JEPALISCO SENAMHI",
    "inicio": "2025-07-05",
-   "fin": "2026-12-07",
+   "fin": "2026-12-10",
    "variables": [
     "tair_med",
     "tair_min",
@@ -692,7 +692,7 @@
    "id": "231",
    "nombre": "J2 - EL MANTARO SENAMHI",
    "inicio": "2025-07-05",
-   "fin": "2026-12-07",
+   "fin": "2026-12-10",
    "variables": [
     "tair_med",
     "tair_min",
@@ -729,7 +729,7 @@
    "id": "232",
    "nombre": "J3 - MUQUI SENAMHI",
    "inicio": "2025-07-05",
-   "fin": "2026-12-07",
+   "fin": "2026-12-10",
    "variables": [
     "tair_med",
     "tair_min",
@@ -803,7 +803,7 @@
    "id": "234",
    "nombre": "J5 - SAN JOSE DE VILLA RICA SENAMHI",
    "inicio": "2025-07-05",
-   "fin": "2026-12-07",
+   "fin": "2026-12-10",
    "variables": [
     "tair_med",
     "tair_min",
@@ -840,7 +840,7 @@
    "id": "235",
    "nombre": "C1 - HUACAYTAQUI SENAMHI",
    "inicio": "2026-07-04",
-   "fin": "2026-12-07",
+   "fin": "2026-12-10",
    "variables": [
     "tair_med",
     "tair_min",
@@ -877,7 +877,7 @@
    "id": "236",
    "nombre": "C2 - USI SENAMHI",
    "inicio": "2025-07-07",
-   "fin": "2026-12-07",
+   "fin": "2026-12-10",
    "variables": [
     "tair_med",
     "tair_min",
@@ -932,7 +932,7 @@
    "id": "238",
    "nombre": "P1 - CAMACANI SENAMHI",
    "inicio": "2025-07-05",
-   "fin": "2026-12-07",
+   "fin": "2026-12-10",
    "variables": [
     "tair_med",
     "tair_min",
@@ -1006,7 +1006,7 @@
    "id": "240",
    "nombre": "P3 - TAHUACO SENAMHI",
    "inicio": "2025-07-05",
-   "fin": "2026-12-07",
+   "fin": "2026-12-10",
    "variables": [
     "tair_med",
     "tair_min",
@@ -1043,7 +1043,7 @@
    "id": "241",
    "nombre": "P4 - RINBCON DE LA CRUZ SENAMHI",
    "inicio": "2025-07-05",
-   "fin": "2026-12-06",
+   "fin": "2026-12-10",
    "variables": [
     "tair_med",
     "tair_min",
@@ -1080,7 +1080,7 @@
    "id": "242",
    "nombre": "EEA - EL CHIRA PIURA SENAMHI",
    "inicio": "2025-07-05",
-   "fin": "2026-12-07",
+   "fin": "2026-12-10",
    "variables": [
     "tair_med",
     "tair_min",
@@ -1154,7 +1154,7 @@
    "id": "244",
    "nombre": "EEA - DONOSO LIMA SENAMHI",
    "inicio": "2025-07-30",
-   "fin": "2026-12-07",
+   "fin": "2026-12-10",
    "variables": [
     "tair_med",
     "tair_min",
@@ -1202,14 +1202,14 @@
     105,
     115
    ],
-   "completitud_hsuelo": 93.5,
+   "completitud_hsuelo": 93.2,
    "horas_descartadas": 0
   },
   {
    "id": "245",
    "nombre": "S1 - MOYOBAMBA SENAMHI",
    "inicio": "2025-07-05",
-   "fin": "2026-12-06",
+   "fin": "2026-12-10",
    "variables": [
     "tair_med",
     "tair_min",
@@ -1246,7 +1246,7 @@
    "id": "246",
    "nombre": "EAMA CHUMBENIQUE  - SENAMHI",
    "inicio": "2026-06-10",
-   "fin": "2026-12-06",
+   "fin": "2026-12-10",
    "variables": [
     "tair_med",
     "tair_min",
@@ -1294,14 +1294,14 @@
     105,
     115
    ],
-   "completitud_hsuelo": 70.6,
+   "completitud_hsuelo": 69.6,
    "horas_descartadas": 1787
   },
   {
    "id": "247",
    "nombre": "EAMA ENTAZ - SENAMHI",
    "inicio": "2026-06-13",
-   "fin": "2026-12-07",
+   "fin": "2026-12-10",
    "variables": [
     "tair_med",
     "tair_min",
